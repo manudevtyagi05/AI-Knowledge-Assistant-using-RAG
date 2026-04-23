@@ -1,0 +1,2 @@
+class RAGAssistantError(Exception):
+    pass

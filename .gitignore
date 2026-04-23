@@ -1,0 +1,57 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Byte-compiled / optimized / DLL files
+*.pyd
+*.pyo
+*.so
+
+# Test / tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+
+# Virtual environments
+.venv
+.venv/
+venv/
+ENV/
+env/
+
+# Editors / OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Local runtime data (created by this project)
+data/
+!data/.gitkeep
+
+# Local logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# uv / pip caches
+.uv/
+pip-wheel-metadata/
